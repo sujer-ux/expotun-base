@@ -1,7 +1,0 @@
-db_path = "expotun.db"
-log_level = "info"
-
-[panel]
-url = "https://panel.example.com"
-token = "replace-with-api-token"
-inbound_id = 1
