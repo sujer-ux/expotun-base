@@ -12,6 +12,13 @@ import (
 type Config struct {
 	DBPath   string `toml:"db_path"`
 	LogLevel string `toml:"log_level"`
+
+	Panel *PanelConfig `toml:"panel"`
+}
+
+type PanelConfig struct {
+	URL   string `toml:"url"`
+	Token string `toml:"token"`
 }
 
 func Get(path string) (Config, bool, error) {

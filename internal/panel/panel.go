@@ -32,11 +32,11 @@ type ClientInfo struct {
 	Upload     int64
 	Download   int64
 	LastOnline time.Time
-	Devices    []DeviceInfo // то, что панель знает по HWID
+	Devices    []DeviceInfo
 }
 
 type DeviceInfo struct {
-	Fingerprint string // сам HWID панель не отдаёт, только отпечаток
+	Fingerprint string
 	UserAgent   string
 	OS          string
 	Model       string
@@ -46,7 +46,7 @@ type DeviceInfo struct {
 type Status struct {
 	XrayState    string
 	PanelVersion string
-	Upload       int64 // трафик всего сервера, не только VPN
+	Upload       int64
 	Download     int64
 	Uptime       time.Duration
 }

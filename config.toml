@@ -1,2 +1,2 @@
 db_path = "expotun.db"
-log_level = "info"
+log_level = "trace"

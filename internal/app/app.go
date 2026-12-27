@@ -18,8 +18,9 @@ const SYSDATADIR = "/var/lib/expotun"
 const DBFILE = "expotun.db"
 
 type App struct {
-	Logger hclog.Logger
-	Store  *storage.Storage
+	Logger     hclog.Logger
+	Store      *storage.Storage
+	ConfigPath string
 
 	config.Config
 }
@@ -74,9 +75,10 @@ func New() (*App, error) {
 	cfg.DBPath = databasePath
 
 	return &App{
-		Config: cfg,
-		Store:  store,
-		Logger: logger,
+		Config:     cfg,
+		Store:      store,
+		Logger:     logger,
+		ConfigPath: configPath,
 	}, nil
 }
 
