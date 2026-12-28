@@ -26,12 +26,13 @@ type User struct {
 	DeviceLimit int
 }
 
-type Device struct {
-	ID       int64
-	UserID   string
-	ClientID string
-	Name     string
-	Link     string
+type Connection struct {
+	ID            int64
+	UserID        string
+	PanelClientID string
+	Name          string
+	Link          string
+	HwidLimit     int
 }
 
 func Open(path string, logger hclog.Logger) (*Storage, error) {
